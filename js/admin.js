@@ -83,13 +83,13 @@
   gate.addEventListener("submit", function (event) {
     event.preventDefault();
     var entered = document.getElementById("code").value.trim();
-    if (entered === "ProCeilings684") {
+    if (entered === "") {
       sessionStorage.setItem("proceilings-auth", "yes");
       gate.classList.add("hidden");
       panel.classList.remove("hidden");
       render();
     } else {
-      alert("That code is not right. Use ProCeilings684");
+    alert("That code is not right.");
     }
   });
   document.getElementById("uploader").addEventListener("submit", function (event) {

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Pro Ceilings Inc.">
+  <rect width="640" height="360" fill="#fff"/>
+  <path fill="#3caa2f" d="M70 168c70-28 150-42 250-42 90 0 170 12 250 40-8 18-28 28-52 28-40 0-62-16-96-16-34 0-52 16-92 16s-58-16-92-16c-36 0-58 18-96 18-22 0-40-8-52-20z"/>
+  <path fill="#2f9a2a" d="M168 78l62-40 62 40v46h-124zM248 92h16v20h-16zM196 92h16v20h-16z"/>
+  <path fill="#2f9a2a" d="M292 70l78-46 78 46v54H292zM332 88h18v22h-18zM392 88h18v22h-18z"/>
+  <path fill="#3caa2f" d="M430 96h18v8h-18z"/>
+  <path fill="#b9b9b9" d="M118 214l-46 92c-4 8 2 16 10 16h28c6 0 10-4 12-10l34-70 18 36c4 8 14 6 16-2l22-62-94 0z"/>
+  <path fill="#d0d0d0" d="M96 300h36l-8 16H104z"/>
+  <text x="188" y="236" fill="#1f8f22" font-family="Arial, sans-serif" font-size="54" font-weight="800">PRO CEILINGS</text>
+  <text x="508" y="228" fill="#1f8f22" font-family="Arial, sans-serif" font-size="22" font-weight="700">INC.</text>
+  <text x="190" y="268" fill="#9a9a9a" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1">DRYWALL REPAIR</text>
+  <text x="190" y="292" fill="#9a9a9a" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1">AND POPCORN REMOVAL</text>
+</svg>
